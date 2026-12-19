@@ -1,0 +1,17 @@
+# Core runtime (the CLI works with just numpy + scikit-learn)
+numpy>=1.24
+scikit-learn>=1.3
+python-dotenv>=1.0
+# Retrieval (used automatically when installed; otherwise a clearly-labelled TF-IDF/BM25 fallback runs)
+sentence-transformers>=2.7
+faiss-cpu>=1.8
+rank-bm25>=0.2.2
+# API + UI
+fastapi>=0.110
+uvicorn>=0.29
+pydantic>=2.6
+streamlit>=1.33
+# Tests
+pytest>=8.0
+httpx>=0.27
+pandas>=2.0
