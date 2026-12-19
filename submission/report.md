@@ -4,8 +4,8 @@ github_repo: "https://github.com/manyata06/FIPL-Winter-Assessment26-27"
 llm_models: ["none"]                # provider, model and purpose, e.g. ["OpenAI gpt-x (solutions)"]. Use ["none"] if no LLM is used.
 embedding_model: "none"           # e.g. "bge-small-en". Use "none" if none is used.
 retrieval: "BM25, TF-IDF"                 # one line, e.g. "BM25 + vector search, top 5"
-storage: ["JSON files", "NumPy vectors (when available)"]                   # e.g. ["LanceDB"] or ["JSON files"]
-extensions_built: ["smarter_retrieval, "better_testing"]          # optional extras built, from: mcp, graphrag, smarter_retrieval, better_testing, safety, cost_speed
+storage: "JSON files", "NumPy vectors (when available)"                  # e.g. ["LanceDB"] or ["JSON files"]
+extensions_built: "smarter_retrieval", "better_testing"          # optional extras built, from: mcp, graphrag, smarter_retrieval, better_testing, safety, cost_speed
 avg_cost_usd_per_ticket: 0.0  # must equal the value in metrics.json
 p95_latency_seconds: 1.077     # 95% of tickets complete within this many seconds
 ---
